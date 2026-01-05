@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Professional DSLR Camera",
+    "description": "High-resolution full-frame camera with interchangeable lens mount. Ideal for photography enthusiasts and professionals.",
+    "currentBidPrice": 500,
+    "timeLeft": "1 days left",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/YBS3dX3q/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Ultra-Slim Business Laptop",
+    "description": "14-inch display, 16GB RAM, 512GB SSD. Perfect for remote work and demanding applications.",
+    "currentBidPrice": 2000,
+    "timeLeft": "1 days left",
+    "bidsCount": 42,
+    "image": "https://i.ibb.co.com/cXSFnq67/Bid3-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Vintage-Style Electric Guitar",
+    "description": "Classic sunburst finish, dual humbucker pickups. Comes with a soft gig bag.",
+    "currentBidPrice": 1000,
+    "timeLeft": "5 days left",
+    "bidsCount": 15,
+    "image": "https://i.ibb.co.com/hF74ybw1/Bid2-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Smart Fitness Tracker Watch",
+    "description": "Tracks heart rate, sleep, and daily steps. Waterproof with a long-lasting battery.",
+    "currentBidPrice": 1200,
+    "timeLeft": "0 days left",
+    "bidsCount": 68,
+    "image": "https://i.ibb.co.com/qM93nMq5/Bid4-min.png"
+  }
+]
