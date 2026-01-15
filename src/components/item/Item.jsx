@@ -24,7 +24,14 @@ const Item = ({item , handleFavourite , isfavorite}) => {
                     
                     <div className="card-actions flex align-middle gap-4">
                         <h4 className='bid-now'>Bid Now</h4>
-                        <button className='heart' onClick={()=>handleFavourite(item)} style={{color: isfavorite? 'red' : 'gray'}}><IoHeart size={30}/></button>
+
+                    
+                        <button className='heart' 
+                            onClick={() => handleFavourite(item)}
+                            style={{color: isfavorite? 'red' : 'gray'}}>
+                            <IoHeart size={30}/>
+                        </button>
+                    
                     </div>
                 
                 </div>

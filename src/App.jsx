@@ -11,11 +11,23 @@ function App() {
   
   const [favourite , setFavourite] = useState([]) ;
 
-  const handleFavourite = (item) =>{
-        setFavourite([...favourite,item]) ;
-        setBidcount( bidcount + item.currentBidPrice ) ;
+//   const handleFavourite = (item) =>{
+//         setFavourite([...favourite,item]) ;
+//         setBidcount( bidcount + item.currentBidPrice ) ;
+//   }
+
+  const handleFavourite = (item) => {
+
+    const isExist = favourite.find(fav => fav.id === item.id);
+
+    if (!isExist) {
+        setFavourite([...favourite, item]);
+        setBidcount(bidcount + item.currentBidPrice);
+    } else {
+        alert("This item is already in your favorites!");
+    }
   }
-  
+
   const removeFavourite = (item , ind) =>{
         const remainingFavorite = favourite.filter( (fav , index) => index !== ind) ;
         setFavourite(remainingFavorite) ;
